@@ -1,0 +1,49 @@
+
+.table-wrapper {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.orders-table thead {
+  background-color: #1976d2;
+  color: #ffffff;
+}
+
+.orders-table th,
+.orders-table td {
+  padding: 12px;
+  text-align: left;
+}
+
+.orders-table tbody tr {
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.orders-table tbody tr:hover {
+  background-color: #f1f7ff;
+}
+
+/* Status styles */
+.status-open {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.status-closed {
+  color: #d32f2f;
+  font-weight: 600;
+}
+
+/* Amount */
+.amount {
+  font-weight: 600;
+}

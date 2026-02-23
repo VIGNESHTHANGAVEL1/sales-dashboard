@@ -1,0 +1,46 @@
+/* Filters.css */
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  background-color: #ffffff;
+}
+
+/* Date inputs */
+.filters input[type="date"] {
+  height: 26px;
+  width: 125px;
+  padding: 2px 6px;
+  font-size: 12px;
+  border: 1px solid #9e9e9e;
+  border-radius: 2px;
+  background-color: #ffffff;
+  color: #000;
+}
+
+/* Dropdown */
+.filters select {
+  height: 26px;
+  width: 65px;
+  padding: 2px 6px;
+  font-size: 12px;
+  border: 1px solid #9e9e9e;
+  border-radius: 2px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+/* Focus (very subtle) */
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: #1976d2;
+}
+
+/* Calendar icon styling (Chrome / Edge) */
+.filters input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+}

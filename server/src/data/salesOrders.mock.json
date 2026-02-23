@@ -1,0 +1,47 @@
+[
+    {
+    "DocEntry": 1001,
+    "DocNum": 500001,
+    "CardCode": "C20001",
+    "CardName": "TSKV Traders",
+    "DocDate": "2026-02-23",
+    "DocDueDate": "2026-02-23",
+    "DocStatus": "O",
+    "DocTotal": 46700,
+    "Currency": "INR",
+    "DocumentLines": [
+      { "ItemCode": "ITM001", "Quantity": 2, "Price": 2300 },
+      { "ItemCode": "ITM002", "Quantity": 3, "Price": 2400 }
+    ]
+  },
+  {
+    "DocEntry": 1002,
+    "DocNum": 500002,
+    "CardCode": "C20001",
+    "CardName": "ABC Traders",
+    "DocDate": "2026-02-23",
+    "DocDueDate": "2026-02-23",
+    "DocStatus": "O",
+    "DocTotal": 12500,
+    "Currency": "INR",
+    "DocumentLines": [
+      { "ItemCode": "ITM001", "Quantity": 2, "Price": 2500 },
+      { "ItemCode": "ITM002", "Quantity": 3, "Price": 2500 }
+    ]
+  },
+  {
+    "DocEntry": 1003,
+    "DocNum": 500003,
+    "CardCode": "C20001",
+    "CardName": "XYZ Traders",
+    "DocDate": "2026-02-23",
+    "DocDueDate": "2026-02-23",
+    "DocStatus": "O",
+    "DocTotal": 23400,
+    "Currency": "INR",
+    "DocumentLines": [
+      { "ItemCode": "ITM001", "Quantity": 2, "Price": 3400 },
+      { "ItemCode": "ITM002", "Quantity": 3, "Price": 3400 }
+    ]
+  }
+]
